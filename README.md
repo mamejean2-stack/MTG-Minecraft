@@ -1,9 +1,26 @@
-# Fabric Example Mod
+# MTG Minecraft
 
-## Setup
+A Magic: The Gathering themed Fabric mod for Minecraft 26.1.
 
-For setup instructions please see the [fabric documentation page](https://docs.fabricmc.net/develop/getting-started/setting-up) that relates to the IDE that you are using.
+## About
+
+This mod brings Magic: The Gathering mechanics and content into Minecraft, including cards, spells, and more.
+
+## Requirements
+
+- Minecraft 26.1
+- Fabric Loader 0.18.5+
+- Fabric API
+- Java 25
+
+## Building
+
+```bash
+./gradlew build
+```
+
+The compiled mod jar will be in `build/libs/`.
 
 ## License
 
-This template is available under the CC0 license. Feel free to learn from it and incorporate it in your own projects.
+MIT
