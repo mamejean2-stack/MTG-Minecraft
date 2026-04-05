@@ -1,0 +1,34 @@
+{
+	"schemaVersion": 1,
+	"id": "mtg_minecraft",
+	"version": "${version}",
+	"name": "MTG Minecraft",
+	"description": "A Magic: The Gathering themed Minecraft mod.",
+	"authors": [
+		"manimusforkei"
+	],
+	"license": "CC0-1.0",
+	"icon": "assets/mtg_minecraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.manimusforkei.mtg_minecraft.MtgMinecraft"
+		],
+		"client": [
+			"com.manimusforkei.mtg_minecraft.MtgMinecraftClient"
+		]
+	},
+	"mixins": [
+		"mtg_minecraft.mixins.json",
+		{
+			"config": "mtg_minecraft.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+		"minecraft": "~26.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
